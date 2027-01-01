@@ -1,0 +1,1 @@
+Install MovieRoll - MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)
